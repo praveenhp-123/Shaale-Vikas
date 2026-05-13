@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="shaale.vikas.ui.LoginFragment"
+        android:label="Login">
+        <action
+            android:id="@+id/action_loginFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_loginFragment_to_signupFragment"
+            app:destination="@id/signupFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signupFragment"
+        android:name="shaale.vikas.ui.SignupFragment"
+        android:label="Sign Up">
+        <action
+            android:id="@+id/action_signupFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/signupFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="shaale.vikas.ui.DashboardFragment"
+        android:label="Dashboard">
+        <action
+            android:id="@+id/action_dashboardFragment_to_addEditNeedFragment"
+            app:destination="@id/addEditNeedFragment" />
+        <action
+            android:id="@+id/action_dashboardFragment_to_needDetailFragment"
+            app:destination="@id/needDetailFragment" />
+        <action
+            android:id="@+id/action_dashboardFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/dashboardFragment"
+            app:popUpToInclusive="true"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditNeedFragment"
+        android:name="shaale.vikas.ui.AddEditNeedFragment"
+        android:label="Add Need" />
+
+    <fragment
+        android:id="@+id/needDetailFragment"
+        android:name="shaale.vikas.ui.NeedDetailFragment"
+        android:label="Need Details">
+        <argument
+            android:name="need"
+            app:argType="shaale.vikas.models.Need" />
+    </fragment>
+</navigation>

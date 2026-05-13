@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "shaale.vikas.app-mergeDebugResources-55:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\NOOTHAN\\.gradle\\caches\\transforms-3\\faa35c0212941935605cc26b8d115392\\transformed\\appcompat-1.6.1\\res\\values-port\\values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

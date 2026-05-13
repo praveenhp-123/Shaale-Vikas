@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#BDBDBD</color>
+    <color name="error">#B00020</color>
+    <color name="on_background">#000000</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_surface">#000000</color>
+    <color name="primary">#4CAF50</color>
+    <color name="primary_variant">#388E3C</color>
+    <color name="progress_background">#E0E0E0</color>
+    <color name="progress_fill">#4CAF50</color>
+    <color name="secondary">#FF9800</color>
+    <color name="secondary_variant">#F57C00</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <string name="add_need">Add Need</string>
+    <string name="app_name">ShaaleVikas</string>
+    <string name="cost_estimate">Cost Estimate (₹)</string>
+    <string name="description">Description</string>
+    <string name="donor_hall_of_fame">Donor Hall of Fame</string>
+    <string name="email">Email</string>
+    <string name="error_occurred">An error occurred.</string>
+    <string name="gcm_defaultSenderId" translatable="false">495087760359</string>
+    <string name="google_api_key" translatable="false">AIzaSyCMDCewQcRh1yV2l6fsS-oVC8BdNQq52NY</string>
+    <string name="google_app_id" translatable="false">1:495087760359:android:7733359388d02740d30342</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCMDCewQcRh1yV2l6fsS-oVC8BdNQq52NY</string>
+    <string name="google_storage_bucket" translatable="false">shaalevikas-ada98.firebasestorage.app</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="name">Full Name</string>
+    <string name="needs_dashboard">School Needs</string>
+    <string name="no_needs_found">No needs found.</string>
+    <string name="password">Password</string>
+    <string name="pledge">Pledge Support</string>
+    <string name="pledged_amount">Pledged: ₹%1$d / ₹%2$d</string>
+    <string name="project_id" translatable="false">shaalevikas-ada98</string>
+    <string name="role_admin">Admin (Headmaster)</string>
+    <string name="role_alumni">Alumni</string>
+    <string name="save">Save</string>
+    <string name="signup">Sign Up</string>
+    <string name="title">Title</string>
+    <string name="upload_image">Upload Image</string>
+    <style name="Theme.ShaaleVikas" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+    </style>
+    <style name="Theme.ShaaleVikas.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

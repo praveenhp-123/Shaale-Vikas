@@ -1,0 +1,902 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:2:1-35:12
+MERGED from [androidx.databinding:viewbinding:8.13.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c68352c861044effdea8f33180bbf7a3\transformed\viewbinding-8.13.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\3d305ac169f888a05525a647593ec16b\transformed\navigation-common-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\7b3de5c381ef5c55c2c0703e9672ec58\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\70440c891f091e7988663d2eb21fef93\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\552362324d0cdc494808edbe86d84f7c\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-fragment:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\baca4a1e2af82b852418d145f4981c58\transformed\navigation-fragment-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\081d8a7973b0a88e5a5ec7eb2d9588d6\transformed\navigation-fragment-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\15777cfce44558e00bae8df586129ac3\transformed\navigation-ui-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b30409c1f4d638eff198029837d4abd7\transformed\navigation-ui-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\724525d4dc170b30f97d3cbf0e8a1bf4\transformed\material-1.11.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c65935689686ad3f06a827fe0c7dcafb\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fab87cc89332e77ebe028d507e1cdabf\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ad3516a91fdad4d457dcb8a337ec1e2e\transformed\appcompat-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b485a506dddfb21fcf6b4c175ef48bb8\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:17:1-35:12
+MERGED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:17:1-40:12
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\129522dc45a6e8886737565685581982\transformed\glide-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fa878d6bf5995440084195d3b2e9f576\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a0ef372322208c844817ed05e78da737\transformed\firebase-auth-ktx-22.3.1\AndroidManifest.xml:2:1-17:12
+MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:17:1-75:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\70a75ed8f6a7a4de6a6a5885af66d12a\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\e8108641a27bbeb67b550f2ca874d189\transformed\play-services-auth-base-18.0.10\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\013b7652f5c1907527c917d0158270a2\transformed\play-services-fido-20.0.1\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e5714f7303ab5973d91b8cb767a7cf2\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:15:1-39:12
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\266cdec647e2a5b5c4c6c2ac66f96d76\transformed\firebase-firestore-ktx-24.10.1\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:15:1-34:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\62b3b5cdc4e321cd7bf94d24d17f0580\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\889e22baee14a0587d7fa5a2b1413eea\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f6278f47180860565b7fd1b519b1c1e2\transformed\play-services-base-18.0.1\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.firebase:firebase-analytics:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\29b4a686985868ebd593b8325ccf990e\transformed\firebase-analytics-21.5.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:17:1-43:12
+MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:2:1-24:12
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5d098d892cfeb1f4f7b7b7ac0685c81f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\11af25827e4fce9136f8ce5d396d67d6\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:17:1-46:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f02ba01e3c82bd6742294fab5490a373\transformed\play-services-measurement-sdk-21.5.0\AndroidManifest.xml:17:1-25:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\e06e587c56ebeb3a8b79856174af63ce\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:17:1-32:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44bfa4071120ff653c7f9e5641638a08\transformed\play-services-stats-17.0.2\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a56a996192f3c2e99eb984cffdd3ecbd\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\46f80f96aad0ee9fa91dc438b02ea693\transformed\loader-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\9f8d0b5ec376227f073175d324e3acfb\transformed\fragment-ktx-1.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ea381a5c554d35cb592c31226f3708a0\transformed\activity-ktx-1.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\127a4cc8b669165d2f75f847d69f255e\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\3349c5a4b260d8da1aba7be860f449af\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\adca3915cea4bb3ff9873f1c29e472e6\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f169d78e1709ae12b33889ca4c15ab0e\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\bcd906c577480f5aa1f6f6f314c7a1a2\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c37f3cee3f915c1d9803fddaab4ec37d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\2557143af2607ae88fb885ecf6f9e104\transformed\lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b6aeee4afe92824ce0c4095a8aaa94b2\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\38023cd1b99fe196e0215769532938f7\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ae1bacd67b4135997963efafeebc3b13\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c9fd7e62c2dc9af4b9766f2bd06ee25b\transformed\lifecycle-livedata-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\e80ddff4ff00cd7c9faeee9dab08aa5f\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\40d71fb3b8f405c283572f7438b02617\transformed\recaptcha-18.4.0\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\90638dc138614e09642d49cc7cb3cf1e\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\277a10c22bfcc724840b34f2eee8bb8f\transformed\window-1.0.0\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b6e8c88acabbee4a22d60f3c8a360704\transformed\ads-adservices-java-1.0.0-beta05\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e4aa049b3e0afb1b878e8fefb4896e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:17:1-28:12
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f72eb09f54b5660b8ba4a45d4fef4669\transformed\integrity-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fe7cd52b9ffc1c202fc73ea83dc0435e\transformed\firebase-installations-interop-17.1.1\AndroidManifest.xml:15:1-19:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\24e708b5848707221ee5ef016a9b52cc\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dc9caa1b680a5a38c3f0105c36cfdf1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:17:1-30:12
+MERGED from [com.google.android.gms:play-services-measurement-base:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\60ed6a34cd79e1976c3d8b570e633cab\transformed\play-services-measurement-base-21.5.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\26495c094232eb0f7bce07a4049ca8e8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\80bf63749feea4fc057ccfc1b3025c76\transformed\play-services-basement-18.2.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\642484689904b086cb272f2f3e6abe33\transformed\fragment-1.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a93bf1e0b80b0132e7a2cfd7d1e1cbd0\transformed\activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\74ccd7f1624e748f5dc5ea4d4f51e238\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c196b22b9150838bf46e311286ab2c3e\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c93899ff104dac06ec6fda7bcd4f0d00\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ddd155acf4d8a37408e23ece8fdd1f76\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b7a2f978c1ecf14f0268832ad3490955\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\7dd6b58daa0fc31283a4e37334173d7c\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\4952b6678db9d87f5a19ba7dbf3ba311\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\2499fceb589996f47f20abf7d43dd0a4\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\4caa0bc9486d9e500c9ee30617ccdfc8\transformed\transition-1.4.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6dacc00e1607a62f0bb2ee08c649329\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\425b80ebd15f01152af51c37c0e5442a\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fa75f2117c175f97ae50bdc2fc7791fa\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c7c9a54663a5d8d9051db81f8ad42a60\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\782cfb276f40da352f4648502190dc11\transformed\gifdecoder-4.16.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\1073e8a11b838d5bbbd2ee59f6ff9208\transformed\exifinterface-1.3.6\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5ba544e0efdca0b9554ab09d94f8117a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5ac90f3daa14e0bf51db63c110544ed7\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.firebase:firebase-components:17.1.5] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\4f9ffe877313d953e85c795cfcae29e3\transformed\firebase-components-17.1.5\AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\39d1a3d4567e3a2cbb7a7f7f78417fbf\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\1574c313fe78167155c7b6131887983e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d4069bf8e7c30e65a35867d1a400bb50\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5f9740ba02dfd63fd3e660a02f9e583b\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5812440a15d766d5d846d08e0b4f0932\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\05aae00dff1314878181a3b7ad480ba8\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6017d080e5ee9fbb809dae260a33af65\transformed\grpc-android-1.57.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\86be0d4461ffe70287ddd017109729e4\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:2:1-11:12
+	package
+		INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:4:5-67
+MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:11:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:22:5-67
+MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:8:5-67
+MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\40d71fb3b8f405c283572f7438b02617\transformed\recaptcha-18.4.0\AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\40d71fb3b8f405c283572f7438b02617\transformed\recaptcha-18.4.0\AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:23:5-67
+	android:name
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:4:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:5:5-79
+MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:10:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:7:5-79
+MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\40d71fb3b8f405c283572f7438b02617\transformed\recaptcha-18.4.0\AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\40d71fb3b8f405c283572f7438b02617\transformed\recaptcha-18.4.0\AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:24:5-79
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6017d080e5ee9fbb809dae260a33af65\transformed\grpc-android-1.57.2\AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6017d080e5ee9fbb809dae260a33af65\transformed\grpc-android-1.57.2\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:5:22-76
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:6:5-76
+	android:name
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:6:22-73
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:7:5-107
+	android:maxSdkVersion
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:7:78-104
+	android:name
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:7:22-77
+queries
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:9:5-14:15
+package#com.google.android.gms
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:10:9-58
+	android:name
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:10:18-55
+intent#action:name:com.google.android.gms.auth.api.signin.SERVICE
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:11:9-13:18
+action#com.google.android.gms.auth.api.signin.SERVICE
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:12:13-85
+	android:name
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:12:21-82
+application
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:16:5-33:19
+INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:16:5-33:19
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\724525d4dc170b30f97d3cbf0e8a1bf4\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\724525d4dc170b30f97d3cbf0e8a1bf4\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c65935689686ad3f06a827fe0c7dcafb\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c65935689686ad3f06a827fe0c7dcafb\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a0ef372322208c844817ed05e78da737\transformed\firebase-auth-ktx-22.3.1\AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a0ef372322208c844817ed05e78da737\transformed\firebase-auth-ktx-22.3.1\AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\013b7652f5c1907527c917d0158270a2\transformed\play-services-fido-20.0.1\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\013b7652f5c1907527c917d0158270a2\transformed\play-services-fido-20.0.1\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e5714f7303ab5973d91b8cb767a7cf2\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e5714f7303ab5973d91b8cb767a7cf2\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:26:5-37:19
+MERGED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:26:5-37:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\266cdec647e2a5b5c4c6c2ac66f96d76\transformed\firebase-firestore-ktx-24.10.1\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\266cdec647e2a5b5c4c6c2ac66f96d76\transformed\firebase-firestore-ktx-24.10.1\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:21:5-32:19
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:21:5-32:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\62b3b5cdc4e321cd7bf94d24d17f0580\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:21:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\62b3b5cdc4e321cd7bf94d24d17f0580\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:21:5-20
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f6278f47180860565b7fd1b519b1c1e2\transformed\play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f6278f47180860565b7fd1b519b1c1e2\transformed\play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.firebase:firebase-analytics:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\29b4a686985868ebd593b8325ccf990e\transformed\firebase-analytics-21.5.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-analytics:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\29b4a686985868ebd593b8325ccf990e\transformed\firebase-analytics-21.5.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:29:5-41:19
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:29:5-41:19
+MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5d098d892cfeb1f4f7b7b7ac0685c81f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5d098d892cfeb1f4f7b7b7ac0685c81f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\11af25827e4fce9136f8ce5d396d67d6\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\11af25827e4fce9136f8ce5d396d67d6\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f02ba01e3c82bd6742294fab5490a373\transformed\play-services-measurement-sdk-21.5.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f02ba01e3c82bd6742294fab5490a373\transformed\play-services-measurement-sdk-21.5.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44bfa4071120ff653c7f9e5641638a08\transformed\play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44bfa4071120ff653c7f9e5641638a08\transformed\play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c37f3cee3f915c1d9803fddaab4ec37d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c37f3cee3f915c1d9803fddaab4ec37d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.window:window:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\277a10c22bfcc724840b34f2eee8bb8f\transformed\window-1.0.0\AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\277a10c22bfcc724840b34f2eee8bb8f\transformed\window-1.0.0\AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e4aa049b3e0afb1b878e8fefb4896e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e4aa049b3e0afb1b878e8fefb4896e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:22:5-26:19
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f72eb09f54b5660b8ba4a45d4fef4669\transformed\integrity-1.2.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f72eb09f54b5660b8ba4a45d4fef4669\transformed\integrity-1.2.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\24e708b5848707221ee5ef016a9b52cc\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\24e708b5848707221ee5ef016a9b52cc\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dc9caa1b680a5a38c3f0105c36cfdf1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dc9caa1b680a5a38c3f0105c36cfdf1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\60ed6a34cd79e1976c3d8b570e633cab\transformed\play-services-measurement-base-21.5.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\60ed6a34cd79e1976c3d8b570e633cab\transformed\play-services-measurement-base-21.5.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\26495c094232eb0f7bce07a4049ca8e8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\26495c094232eb0f7bce07a4049ca8e8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\80bf63749feea4fc057ccfc1b3025c76\transformed\play-services-basement-18.2.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\80bf63749feea4fc057ccfc1b3025c76\transformed\play-services-basement-18.2.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5ba544e0efdca0b9554ab09d94f8117a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5ba544e0efdca0b9554ab09d94f8117a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\1574c313fe78167155c7b6131887983e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\1574c313fe78167155c7b6131887983e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:21:9-35
+	android:label
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:19:9-41
+	android:roundIcon
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:20:9-54
+	android:icon
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:18:9-43
+	android:allowBackup
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:17:9-35
+	android:theme
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:22:9-49
+activity#shaale.vikas.MainActivity
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:24:9-32:20
+	android:exported
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:26:13-36
+	android:theme
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:27:13-65
+	android:name
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:25:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:28:13-31:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:29:17-69
+	android:name
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:29:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:30:17-77
+	android:name
+		ADDED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml:30:27-74
+uses-sdk
+INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.13.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c68352c861044effdea8f33180bbf7a3\transformed\viewbinding-8.13.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.13.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c68352c861044effdea8f33180bbf7a3\transformed\viewbinding-8.13.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\3d305ac169f888a05525a647593ec16b\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\3d305ac169f888a05525a647593ec16b\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\7b3de5c381ef5c55c2c0703e9672ec58\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\7b3de5c381ef5c55c2c0703e9672ec58\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\70440c891f091e7988663d2eb21fef93\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\70440c891f091e7988663d2eb21fef93\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\552362324d0cdc494808edbe86d84f7c\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\552362324d0cdc494808edbe86d84f7c\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\baca4a1e2af82b852418d145f4981c58\transformed\navigation-fragment-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\baca4a1e2af82b852418d145f4981c58\transformed\navigation-fragment-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\081d8a7973b0a88e5a5ec7eb2d9588d6\transformed\navigation-fragment-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\081d8a7973b0a88e5a5ec7eb2d9588d6\transformed\navigation-fragment-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\15777cfce44558e00bae8df586129ac3\transformed\navigation-ui-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\15777cfce44558e00bae8df586129ac3\transformed\navigation-ui-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b30409c1f4d638eff198029837d4abd7\transformed\navigation-ui-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.7] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b30409c1f4d638eff198029837d4abd7\transformed\navigation-ui-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\724525d4dc170b30f97d3cbf0e8a1bf4\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\724525d4dc170b30f97d3cbf0e8a1bf4\transformed\material-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c65935689686ad3f06a827fe0c7dcafb\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c65935689686ad3f06a827fe0c7dcafb\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fab87cc89332e77ebe028d507e1cdabf\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fab87cc89332e77ebe028d507e1cdabf\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ad3516a91fdad4d457dcb8a337ec1e2e\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ad3516a91fdad4d457dcb8a337ec1e2e\transformed\appcompat-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b485a506dddfb21fcf6b4c175ef48bb8\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b485a506dddfb21fcf6b4c175ef48bb8\transformed\emoji2-views-helper-1.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\129522dc45a6e8886737565685581982\transformed\glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:glide:4.16.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\129522dc45a6e8886737565685581982\transformed\glide-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fa878d6bf5995440084195d3b2e9f576\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fa878d6bf5995440084195d3b2e9f576\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a0ef372322208c844817ed05e78da737\transformed\firebase-auth-ktx-22.3.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a0ef372322208c844817ed05e78da737\transformed\firebase-auth-ktx-22.3.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:21:5-23:64
+MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:21:5-23:64
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\70a75ed8f6a7a4de6a6a5885af66d12a\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\70a75ed8f6a7a4de6a6a5885af66d12a\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\e8108641a27bbeb67b550f2ca874d189\transformed\play-services-auth-base-18.0.10\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.10] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\e8108641a27bbeb67b550f2ca874d189\transformed\play-services-auth-base-18.0.10\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\013b7652f5c1907527c917d0158270a2\transformed\play-services-fido-20.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\013b7652f5c1907527c917d0158270a2\transformed\play-services-fido-20.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e5714f7303ab5973d91b8cb767a7cf2\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e5714f7303ab5973d91b8cb767a7cf2\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\266cdec647e2a5b5c4c6c2ac66f96d76\transformed\firebase-firestore-ktx-24.10.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\266cdec647e2a5b5c4c6c2ac66f96d76\transformed\firebase-firestore-ktx-24.10.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\62b3b5cdc4e321cd7bf94d24d17f0580\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\62b3b5cdc4e321cd7bf94d24d17f0580\transformed\firebase-appcheck-interop-17.1.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\889e22baee14a0587d7fa5a2b1413eea\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\889e22baee14a0587d7fa5a2b1413eea\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f6278f47180860565b7fd1b519b1c1e2\transformed\play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f6278f47180860565b7fd1b519b1c1e2\transformed\play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.firebase:firebase-analytics:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\29b4a686985868ebd593b8325ccf990e\transformed\firebase-analytics-21.5.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\29b4a686985868ebd593b8325ccf990e\transformed\firebase-analytics-21.5.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5d098d892cfeb1f4f7b7b7ac0685c81f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5d098d892cfeb1f4f7b7b7ac0685c81f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\11af25827e4fce9136f8ce5d396d67d6\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\11af25827e4fce9136f8ce5d396d67d6\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:19:5-44
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f02ba01e3c82bd6742294fab5490a373\transformed\play-services-measurement-sdk-21.5.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f02ba01e3c82bd6742294fab5490a373\transformed\play-services-measurement-sdk-21.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\e06e587c56ebeb3a8b79856174af63ce\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\e06e587c56ebeb3a8b79856174af63ce\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44bfa4071120ff653c7f9e5641638a08\transformed\play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44bfa4071120ff653c7f9e5641638a08\transformed\play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a56a996192f3c2e99eb984cffdd3ecbd\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a56a996192f3c2e99eb984cffdd3ecbd\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\46f80f96aad0ee9fa91dc438b02ea693\transformed\loader-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\46f80f96aad0ee9fa91dc438b02ea693\transformed\loader-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\9f8d0b5ec376227f073175d324e3acfb\transformed\fragment-ktx-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\9f8d0b5ec376227f073175d324e3acfb\transformed\fragment-ktx-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ea381a5c554d35cb592c31226f3708a0\transformed\activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ea381a5c554d35cb592c31226f3708a0\transformed\activity-ktx-1.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\127a4cc8b669165d2f75f847d69f255e\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\127a4cc8b669165d2f75f847d69f255e\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\3349c5a4b260d8da1aba7be860f449af\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\3349c5a4b260d8da1aba7be860f449af\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\adca3915cea4bb3ff9873f1c29e472e6\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\adca3915cea4bb3ff9873f1c29e472e6\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f169d78e1709ae12b33889ca4c15ab0e\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f169d78e1709ae12b33889ca4c15ab0e\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\bcd906c577480f5aa1f6f6f314c7a1a2\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\bcd906c577480f5aa1f6f6f314c7a1a2\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c37f3cee3f915c1d9803fddaab4ec37d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c37f3cee3f915c1d9803fddaab4ec37d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\2557143af2607ae88fb885ecf6f9e104\transformed\lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\2557143af2607ae88fb885ecf6f9e104\transformed\lifecycle-livedata-core-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b6aeee4afe92824ce0c4095a8aaa94b2\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b6aeee4afe92824ce0c4095a8aaa94b2\transformed\lifecycle-livedata-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\38023cd1b99fe196e0215769532938f7\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\38023cd1b99fe196e0215769532938f7\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ae1bacd67b4135997963efafeebc3b13\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ae1bacd67b4135997963efafeebc3b13\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c9fd7e62c2dc9af4b9766f2bd06ee25b\transformed\lifecycle-livedata-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-ktx:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c9fd7e62c2dc9af4b9766f2bd06ee25b\transformed\lifecycle-livedata-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\e80ddff4ff00cd7c9faeee9dab08aa5f\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\e80ddff4ff00cd7c9faeee9dab08aa5f\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\40d71fb3b8f405c283572f7438b02617\transformed\recaptcha-18.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\40d71fb3b8f405c283572f7438b02617\transformed\recaptcha-18.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\90638dc138614e09642d49cc7cb3cf1e\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\90638dc138614e09642d49cc7cb3cf1e\transformed\slidingpanelayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\277a10c22bfcc724840b34f2eee8bb8f\transformed\window-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\277a10c22bfcc724840b34f2eee8bb8f\transformed\window-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b6e8c88acabbee4a22d60f3c8a360704\transformed\ads-adservices-java-1.0.0-beta05\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b6e8c88acabbee4a22d60f3c8a360704\transformed\ads-adservices-java-1.0.0-beta05\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e4aa049b3e0afb1b878e8fefb4896e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e4aa049b3e0afb1b878e8fefb4896e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f72eb09f54b5660b8ba4a45d4fef4669\transformed\integrity-1.2.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f72eb09f54b5660b8ba4a45d4fef4669\transformed\integrity-1.2.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fe7cd52b9ffc1c202fc73ea83dc0435e\transformed\firebase-installations-interop-17.1.1\AndroidManifest.xml:17:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fe7cd52b9ffc1c202fc73ea83dc0435e\transformed\firebase-installations-interop-17.1.1\AndroidManifest.xml:17:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\24e708b5848707221ee5ef016a9b52cc\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\24e708b5848707221ee5ef016a9b52cc\transformed\play-services-tasks-18.0.2\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dc9caa1b680a5a38c3f0105c36cfdf1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dc9caa1b680a5a38c3f0105c36cfdf1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\60ed6a34cd79e1976c3d8b570e633cab\transformed\play-services-measurement-base-21.5.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\60ed6a34cd79e1976c3d8b570e633cab\transformed\play-services-measurement-base-21.5.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\26495c094232eb0f7bce07a4049ca8e8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\26495c094232eb0f7bce07a4049ca8e8\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\80bf63749feea4fc057ccfc1b3025c76\transformed\play-services-basement-18.2.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\80bf63749feea4fc057ccfc1b3025c76\transformed\play-services-basement-18.2.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\642484689904b086cb272f2f3e6abe33\transformed\fragment-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\642484689904b086cb272f2f3e6abe33\transformed\fragment-1.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a93bf1e0b80b0132e7a2cfd7d1e1cbd0\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a93bf1e0b80b0132e7a2cfd7d1e1cbd0\transformed\activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\74ccd7f1624e748f5dc5ea4d4f51e238\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\74ccd7f1624e748f5dc5ea4d4f51e238\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c196b22b9150838bf46e311286ab2c3e\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c196b22b9150838bf46e311286ab2c3e\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c93899ff104dac06ec6fda7bcd4f0d00\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c93899ff104dac06ec6fda7bcd4f0d00\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ddd155acf4d8a37408e23ece8fdd1f76\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ddd155acf4d8a37408e23ece8fdd1f76\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b7a2f978c1ecf14f0268832ad3490955\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b7a2f978c1ecf14f0268832ad3490955\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\7dd6b58daa0fc31283a4e37334173d7c\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\7dd6b58daa0fc31283a4e37334173d7c\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\4952b6678db9d87f5a19ba7dbf3ba311\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\4952b6678db9d87f5a19ba7dbf3ba311\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\2499fceb589996f47f20abf7d43dd0a4\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\2499fceb589996f47f20abf7d43dd0a4\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\4caa0bc9486d9e500c9ee30617ccdfc8\transformed\transition-1.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\4caa0bc9486d9e500c9ee30617ccdfc8\transformed\transition-1.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6dacc00e1607a62f0bb2ee08c649329\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6dacc00e1607a62f0bb2ee08c649329\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\425b80ebd15f01152af51c37c0e5442a\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\425b80ebd15f01152af51c37c0e5442a\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fa75f2117c175f97ae50bdc2fc7791fa\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fa75f2117c175f97ae50bdc2fc7791fa\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c7c9a54663a5d8d9051db81f8ad42a60\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c7c9a54663a5d8d9051db81f8ad42a60\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\782cfb276f40da352f4648502190dc11\transformed\gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:gifdecoder:4.16.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\782cfb276f40da352f4648502190dc11\transformed\gifdecoder-4.16.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\1073e8a11b838d5bbbd2ee59f6ff9208\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\1073e8a11b838d5bbbd2ee59f6ff9208\transformed\exifinterface-1.3.6\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5ba544e0efdca0b9554ab09d94f8117a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5ba544e0efdca0b9554ab09d94f8117a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5ac90f3daa14e0bf51db63c110544ed7\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5ac90f3daa14e0bf51db63c110544ed7\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-components:17.1.5] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\4f9ffe877313d953e85c795cfcae29e3\transformed\firebase-components-17.1.5\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:17.1.5] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\4f9ffe877313d953e85c795cfcae29e3\transformed\firebase-components-17.1.5\AndroidManifest.xml:18:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\39d1a3d4567e3a2cbb7a7f7f78417fbf\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\39d1a3d4567e3a2cbb7a7f7f78417fbf\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\1574c313fe78167155c7b6131887983e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\1574c313fe78167155c7b6131887983e\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d4069bf8e7c30e65a35867d1a400bb50\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d4069bf8e7c30e65a35867d1a400bb50\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5f9740ba02dfd63fd3e660a02f9e583b\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5f9740ba02dfd63fd3e660a02f9e583b\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5812440a15d766d5d846d08e0b4f0932\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5812440a15d766d5d846d08e0b4f0932\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\05aae00dff1314878181a3b7ad480ba8\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\05aae00dff1314878181a3b7ad480ba8\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6017d080e5ee9fbb809dae260a33af65\transformed\grpc-android-1.57.2\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6017d080e5ee9fbb809dae260a33af65\transformed\grpc-android-1.57.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\86be0d4461ffe70287ddd017109729e4\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\86be0d4461ffe70287ddd017109729e4\transformed\protolite-well-known-types-18.0.0\AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:23:9-61
+	android:targetSdkVersion
+		INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\NOOTHAN\Downloads\android app\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c37f3cee3f915c1d9803fddaab4ec37d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c37f3cee3f915c1d9803fddaab4ec37d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5ba544e0efdca0b9554ab09d94f8117a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5ba544e0efdca0b9554ab09d94f8117a\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:21.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\AndroidManifest.xml:34:13-89
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a0ef372322208c844817ed05e78da737\transformed\firebase-auth-ktx-22.3.1\AndroidManifest.xml:8:9-14:19
+MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e5714f7303ab5973d91b8cb767a7cf2\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e5714f7303ab5973d91b8cb767a7cf2\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:27:9-36:19
+MERGED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:27:9-36:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\266cdec647e2a5b5c4c6c2ac66f96d76\transformed\firebase-firestore-ktx-24.10.1\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\266cdec647e2a5b5c4c6c2ac66f96d76\transformed\firebase-firestore-ktx-24.10.1\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:22:9-31:19
+MERGED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:22:9-31:19
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:34:9-40:19
+MERGED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:34:9-40:19
+MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5d098d892cfeb1f4f7b7b7ac0685c81f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5d098d892cfeb1f4f7b7b7ac0685c81f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a0ef372322208c844817ed05e78da737\transformed\firebase-auth-ktx-22.3.1\AndroidManifest.xml:10:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a0ef372322208c844817ed05e78da737\transformed\firebase-auth-ktx-22.3.1\AndroidManifest.xml:9:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar
+ADDED from [com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a0ef372322208c844817ed05e78da737\transformed\firebase-auth-ktx-22.3.1\AndroidManifest.xml:11:13-13:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a0ef372322208c844817ed05e78da737\transformed\firebase-auth-ktx-22.3.1\AndroidManifest.xml:13:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth-ktx:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a0ef372322208c844817ed05e78da737\transformed\firebase-auth-ktx-22.3.1\AndroidManifest.xml:12:17-119
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:53:13-63:29
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:22.3.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d062007a229a6119e6927d803d2864f1\transformed\firebase-auth-22.3.1\AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.storage.ktx.FirebaseStorageLegacyRegistrar
+ADDED from [com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e5714f7303ab5973d91b8cb767a7cf2\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e5714f7303ab5973d91b8cb767a7cf2\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-storage-ktx:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e5714f7303ab5973d91b8cb767a7cf2\transformed\firebase-storage-ktx-20.3.0\AndroidManifest.xml:13:17-125
+meta-data#com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar
+ADDED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:30:13-32:85
+	android:value
+		ADDED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:32:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:31:17-118
+meta-data#com.google.firebase.components:com.google.firebase.storage.StorageRegistrar
+ADDED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:33:13-35:85
+	android:value
+		ADDED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:35:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-storage:20.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\44b498899b53d2503210c78d5c51153d\transformed\firebase-storage-20.3.0\AndroidManifest.xml:34:17-107
+meta-data#com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar
+ADDED from [com.google.firebase:firebase-firestore-ktx:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\266cdec647e2a5b5c4c6c2ac66f96d76\transformed\firebase-firestore-ktx-24.10.1\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore-ktx:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\266cdec647e2a5b5c4c6c2ac66f96d76\transformed\firebase-firestore-ktx-24.10.1\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore-ktx:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\266cdec647e2a5b5c4c6c2ac66f96d76\transformed\firebase-firestore-ktx-24.10.1\AndroidManifest.xml:13:17-129
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:24.10.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\17eb1119d36d92731746bc12455be7dc\transformed\firebase-firestore-24.10.1\AndroidManifest.xml:21:17-111
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar
+ADDED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:25:13-27:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:27:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:26:17-120
+meta-data#com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar
+ADDED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:28:13-30:85
+	android:value
+		ADDED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:30:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-appcheck:17.1.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a193b1025dbac4ee38134b00490a7ba6\transformed\firebase-appcheck-17.1.1\AndroidManifest.xml:29:17-117
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f6278f47180860565b7fd1b519b1c1e2\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f6278f47180860565b7fd1b519b1c1e2\transformed\play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f6278f47180860565b7fd1b519b1c1e2\transformed\play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f6278f47180860565b7fd1b519b1c1e2\transformed\play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:24:22-65
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dc9caa1b680a5a38c3f0105c36cfdf1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dc9caa1b680a5a38c3f0105c36cfdf1\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:25:22-76
+uses-permission#android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:26:5-88
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:27:5-88
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:27:5-88
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:26:22-85
+uses-permission#android.permission.ACCESS_ADSERVICES_AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:27:5-82
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:28:5-82
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c78b507c5ed06b18ca315957774df6cb\transformed\play-services-measurement-sdk-api-21.5.0\AndroidManifest.xml:28:5-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:27:22-79
+property#android.adservices.AD_SERVICES_CONFIG
+ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:30:9-32:61
+	android:resource
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:32:13-58
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:31:13-65
+meta-data#com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar
+ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:37:13-39:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:39:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\AndroidManifest.xml:38:17-139
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar
+ADDED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:15:13-17:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:17:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:16:17-130
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar
+ADDED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:18:13-20:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:20:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8775f5173870e738270919d3f1499827\transformed\firebase-installations-17.2.0\AndroidManifest.xml:19:17-127
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5d098d892cfeb1f4f7b7b7ac0685c81f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5d098d892cfeb1f4f7b7b7ac0685c81f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5d098d892cfeb1f4f7b7b7ac0685c81f\transformed\firebase-common-ktx-20.4.2\AndroidManifest.xml:13:17-116
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:20.4.2] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\AndroidManifest.xml:36:17-109
+uses-permission#com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\6dab74b155e553d2bf0a26e52709d906\transformed\play-services-measurement-impl-21.5.0\AndroidManifest.xml:26:5-110
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:26:22-107
+receiver#com.google.android.gms.measurement.AppMeasurementReceiver
+ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:29:9-33:20
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:31:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:30:13-85
+service#com.google.android.gms.measurement.AppMeasurementService
+ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:35:9-38:40
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:38:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:36:13-84
+service#com.google.android.gms.measurement.AppMeasurementJobService
+ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:39:9-43:72
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:41:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:42:13-37
+	android:permission
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:43:13-69
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:21.5.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fcc6bd14471e27b18f8057802f2798ce\transformed\play-services-measurement-21.5.0\AndroidManifest.xml:40:13-87
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c37f3cee3f915c1d9803fddaab4ec37d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c37f3cee3f915c1d9803fddaab4ec37d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c37f3cee3f915c1d9803fddaab4ec37d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\40d71fb3b8f405c283572f7438b02617\transformed\recaptcha-18.4.0\AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\40d71fb3b8f405c283572f7438b02617\transformed\recaptcha-18.4.0\AndroidManifest.xml:9:22-95
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\277a10c22bfcc724840b34f2eee8bb8f\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\277a10c22bfcc724840b34f2eee8bb8f\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\277a10c22bfcc724840b34f2eee8bb8f\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\277a10c22bfcc724840b34f2eee8bb8f\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\277a10c22bfcc724840b34f2eee8bb8f\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\277a10c22bfcc724840b34f2eee8bb8f\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+uses-library#android.ext.adservices
+ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e4aa049b3e0afb1b878e8fefb4896e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e4aa049b3e0afb1b878e8fefb4896e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e4aa049b3e0afb1b878e8fefb4896e3\transformed\ads-adservices-1.0.0-beta05\AndroidManifest.xml:24:13-50
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\80bf63749feea4fc057ccfc1b3025c76\transformed\play-services-basement-18.2.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\80bf63749feea4fc057ccfc1b3025c76\transformed\play-services-basement-18.2.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.2.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\80bf63749feea4fc057ccfc1b3025c76\transformed\play-services-basement-18.2.0\AndroidManifest.xml:22:13-58
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#shaale.vikas.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#shaale.vikas.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

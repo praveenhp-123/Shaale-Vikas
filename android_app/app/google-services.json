@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "495087760359",
+    "project_id": "shaalevikas-ada98",
+    "storage_bucket": "shaalevikas-ada98.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:495087760359:android:7733359388d02740d30342",
+        "android_client_info": {
+          "package_name": "shaale.vikas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMDCewQcRh1yV2l6fsS-oVC8BdNQq52NY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

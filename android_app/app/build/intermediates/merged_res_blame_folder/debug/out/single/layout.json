@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "shaale.vikas.app-mergeDebugResources-56:/layout/activity_main.xml",
+        "source": "shaale.vikas.app-main-59:/layout/activity_main.xml"
+    },
+    {
+        "merged": "shaale.vikas.app-mergeDebugResources-56:/layout/fragment_need_detail.xml",
+        "source": "shaale.vikas.app-main-59:/layout/fragment_need_detail.xml"
+    },
+    {
+        "merged": "shaale.vikas.app-mergeDebugResources-56:/layout/fragment_add_edit_need.xml",
+        "source": "shaale.vikas.app-main-59:/layout/fragment_add_edit_need.xml"
+    },
+    {
+        "merged": "shaale.vikas.app-mergeDebugResources-56:/layout/item_donor.xml",
+        "source": "shaale.vikas.app-main-59:/layout/item_donor.xml"
+    },
+    {
+        "merged": "shaale.vikas.app-mergeDebugResources-56:/layout/fragment_dashboard.xml",
+        "source": "shaale.vikas.app-main-59:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "shaale.vikas.app-mergeDebugResources-56:/layout/item_need.xml",
+        "source": "shaale.vikas.app-main-59:/layout/item_need.xml"
+    },
+    {
+        "merged": "shaale.vikas.app-mergeDebugResources-56:/layout/fragment_login.xml",
+        "source": "shaale.vikas.app-main-59:/layout/fragment_login.xml"
+    }
+]

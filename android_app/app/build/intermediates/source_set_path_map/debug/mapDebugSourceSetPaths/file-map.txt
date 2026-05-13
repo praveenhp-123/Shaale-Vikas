@@ -1,0 +1,62 @@
+shaale.vikas.app-navigation-fragment-ktx-2.7.7-0 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\081d8a7973b0a88e5a5ec7eb2d9588d6\transformed\navigation-fragment-ktx-2.7.7\res
+shaale.vikas.app-emoji2-1.2.0-1 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\0dfd11db2edee92fcbcd400895309a39\transformed\emoji2-1.2.0\res
+shaale.vikas.app-lifecycle-runtime-ktx-2.7.0-2 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\127a4cc8b669165d2f75f847d69f255e\transformed\lifecycle-runtime-ktx-2.7.0\res
+shaale.vikas.app-glide-4.16.0-3 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\129522dc45a6e8886737565685581982\transformed\glide-4.16.0\res
+shaale.vikas.app-navigation-ui-ktx-2.7.7-4 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\15777cfce44558e00bae8df586129ac3\transformed\navigation-ui-ktx-2.7.7\res
+shaale.vikas.app-play-services-auth-21.0.0-5 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\234657f37d3c85ffef9d5b0dffd0d167\transformed\play-services-auth-21.0.0\res
+shaale.vikas.app-browser-1.4.0-6 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\2499fceb589996f47f20abf7d43dd0a4\transformed\browser-1.4.0\res
+shaale.vikas.app-lifecycle-livedata-core-ktx-2.7.0-7 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\2557143af2607ae88fb885ecf6f9e104\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+shaale.vikas.app-window-1.0.0-8 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\277a10c22bfcc724840b34f2eee8bb8f\transformed\window-1.0.0\res
+shaale.vikas.app-profileinstaller-1.3.0-9 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\30c4bd97439986334d7909581b754780\transformed\profileinstaller-1.3.0\res
+shaale.vikas.app-lifecycle-livedata-core-2.7.0-10 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\3349c5a4b260d8da1aba7be860f449af\transformed\lifecycle-livedata-core-2.7.0\res
+shaale.vikas.app-lifecycle-runtime-2.7.0-11 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\38023cd1b99fe196e0215769532938f7\transformed\lifecycle-runtime-2.7.0\res
+shaale.vikas.app-navigation-common-2.7.7-12 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\3d305ac169f888a05525a647593ec16b\transformed\navigation-common-2.7.7\res
+shaale.vikas.app-annotation-experimental-1.3.0-13 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\425b80ebd15f01152af51c37c0e5442a\transformed\annotation-experimental-1.3.0\res
+shaale.vikas.app-transition-1.4.1-14 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\4caa0bc9486d9e500c9ee30617ccdfc8\transformed\transition-1.4.1\res
+shaale.vikas.app-navigation-runtime-ktx-2.7.7-15 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\552362324d0cdc494808edbe86d84f7c\transformed\navigation-runtime-ktx-2.7.7\res
+shaale.vikas.app-startup-runtime-1.1.1-16 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\5ba544e0efdca0b9554ab09d94f8117a\transformed\startup-runtime-1.1.1\res
+shaale.vikas.app-fragment-1.6.2-17 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\642484689904b086cb272f2f3e6abe33\transformed\fragment-1.6.2\res
+shaale.vikas.app-navigation-runtime-2.7.7-18 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\70440c891f091e7988663d2eb21fef93\transformed\navigation-runtime-2.7.7\res
+shaale.vikas.app-material-1.11.0-19 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\724525d4dc170b30f97d3cbf0e8a1bf4\transformed\material-1.11.0\res
+shaale.vikas.app-drawerlayout-1.1.1-20 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\74ccd7f1624e748f5dc5ea4d4f51e238\transformed\drawerlayout-1.1.1\res
+shaale.vikas.app-navigation-common-ktx-2.7.7-21 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\7b3de5c381ef5c55c2c0703e9672ec58\transformed\navigation-common-ktx-2.7.7\res
+shaale.vikas.app-play-services-basement-18.2.0-22 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\80bf63749feea4fc057ccfc1b3025c76\transformed\play-services-basement-18.2.0\res
+shaale.vikas.app-ads-adservices-1.0.0-beta05-23 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\8e4aa049b3e0afb1b878e8fefb4896e3\transformed\ads-adservices-1.0.0-beta05\res
+shaale.vikas.app-slidingpanelayout-1.2.0-24 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\90638dc138614e09642d49cc7cb3cf1e\transformed\slidingpanelayout-1.2.0\res
+shaale.vikas.app-play-services-measurement-api-21.5.0-25 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\95dff34f8bac4295955cae8b77a00a20\transformed\play-services-measurement-api-21.5.0\res
+shaale.vikas.app-fragment-ktx-1.6.2-26 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\9f8d0b5ec376227f073175d324e3acfb\transformed\fragment-ktx-1.6.2\res
+shaale.vikas.app-core-1.12.0-27 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6d4e97ebe275329bfdf1da25473a61a\transformed\core-1.12.0\res
+shaale.vikas.app-core-ktx-1.12.0-28 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a6dacc00e1607a62f0bb2ee08c649329\transformed\core-ktx-1.12.0\res
+shaale.vikas.app-activity-1.8.0-29 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\a93bf1e0b80b0132e7a2cfd7d1e1cbd0\transformed\activity-1.8.0\res
+shaale.vikas.app-appcompat-1.6.1-30 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ad3516a91fdad4d457dcb8a337ec1e2e\transformed\appcompat-1.6.1\res
+shaale.vikas.app-lifecycle-viewmodel-savedstate-2.7.0-31 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\adca3915cea4bb3ff9873f1c29e472e6\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+shaale.vikas.app-lifecycle-viewmodel-2.7.0-32 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ae1bacd67b4135997963efafeebc3b13\transformed\lifecycle-viewmodel-2.7.0\res
+shaale.vikas.app-navigation-ui-2.7.7-33 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b30409c1f4d638eff198029837d4abd7\transformed\navigation-ui-2.7.7\res
+shaale.vikas.app-emoji2-views-helper-1.2.0-34 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b485a506dddfb21fcf6b4c175ef48bb8\transformed\emoji2-views-helper-1.2.0\res
+shaale.vikas.app-lifecycle-livedata-2.7.0-35 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b6aeee4afe92824ce0c4095a8aaa94b2\transformed\lifecycle-livedata-2.7.0\res
+shaale.vikas.app-ads-adservices-java-1.0.0-beta05-36 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b6e8c88acabbee4a22d60f3c8a360704\transformed\ads-adservices-java-1.0.0-beta05\res
+shaale.vikas.app-firebase-common-20.4.2-37 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b76700ae9be42d30ebb3c527a8861a4e\transformed\firebase-common-20.4.2\res
+shaale.vikas.app-recyclerview-1.1.0-38 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\b7a2f978c1ecf14f0268832ad3490955\transformed\recyclerview-1.1.0\res
+shaale.vikas.app-navigation-fragment-2.7.7-39 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\baca4a1e2af82b852418d145f4981c58\transformed\navigation-fragment-2.7.7\res
+shaale.vikas.app-savedstate-1.2.1-40 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\bcd906c577480f5aa1f6f6f314c7a1a2\transformed\savedstate-1.2.1\res
+shaale.vikas.app-coordinatorlayout-1.1.0-41 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c196b22b9150838bf46e311286ab2c3e\transformed\coordinatorlayout-1.1.0\res
+shaale.vikas.app-lifecycle-process-2.7.0-42 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c37f3cee3f915c1d9803fddaab4ec37d\transformed\lifecycle-process-2.7.0\res
+shaale.vikas.app-constraintlayout-2.1.4-43 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c65935689686ad3f06a827fe0c7dcafb\transformed\constraintlayout-2.1.4\res
+shaale.vikas.app-cardview-1.0.0-44 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c7c9a54663a5d8d9051db81f8ad42a60\transformed\cardview-1.0.0\res
+shaale.vikas.app-lifecycle-livedata-ktx-2.7.0-45 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\c9fd7e62c2dc9af4b9766f2bd06ee25b\transformed\lifecycle-livedata-ktx-2.7.0\res
+shaale.vikas.app-core-runtime-2.2.0-46 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\d4069bf8e7c30e65a35867d1a400bb50\transformed\core-runtime-2.2.0\res
+shaale.vikas.app-lifecycle-viewmodel-ktx-2.7.0-47 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\e80ddff4ff00cd7c9faeee9dab08aa5f\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+shaale.vikas.app-activity-ktx-1.8.0-48 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\ea381a5c554d35cb592c31226f3708a0\transformed\activity-ktx-1.8.0\res
+shaale.vikas.app-savedstate-ktx-1.2.1-49 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f169d78e1709ae12b33889ca4c15ab0e\transformed\savedstate-ktx-1.2.1\res
+shaale.vikas.app-play-services-base-18.0.1-50 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\f6278f47180860565b7fd1b519b1c1e2\transformed\play-services-base-18.0.1\res
+shaale.vikas.app-viewpager2-1.0.0-51 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fa878d6bf5995440084195d3b2e9f576\transformed\viewpager2-1.0.0\res
+shaale.vikas.app-appcompat-resources-1.6.1-52 C:\Users\NOOTHAN\.gradle\caches\8.13\transforms\fab87cc89332e77ebe028d507e1cdabf\transformed\appcompat-resources-1.6.1\res
+shaale.vikas.app-pngs-53 C:\Users\NOOTHAN\Downloads\android app\app\build\generated\res\pngs\debug
+shaale.vikas.app-res-54 C:\Users\NOOTHAN\Downloads\android app\app\build\generated\res\processDebugGoogleServices
+shaale.vikas.app-resValues-55 C:\Users\NOOTHAN\Downloads\android app\app\build\generated\res\resValues\debug
+shaale.vikas.app-updated_navigation_xml-56 C:\Users\NOOTHAN\Downloads\android app\app\build\generated\updated_navigation_xml\debug
+shaale.vikas.app-packageDebugResources-57 C:\Users\NOOTHAN\Downloads\android app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+shaale.vikas.app-packageDebugResources-58 C:\Users\NOOTHAN\Downloads\android app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+shaale.vikas.app-debug-59 C:\Users\NOOTHAN\Downloads\android app\app\build\intermediates\merged_res\debug\mergeDebugResources
+shaale.vikas.app-debug-60 C:\Users\NOOTHAN\Downloads\android app\app\src\debug\res
+shaale.vikas.app-main-61 C:\Users\NOOTHAN\Downloads\android app\app\src\main\res

@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\drawable_donor_avatar_bg.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\drawable\\donor_avatar_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\layout_fragment_login.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\menu_dashboard_menu.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\menu\\dashboard_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\layout_fragment_need_detail.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\layout\\fragment_need_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\drawable_custom_progress_bar.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\drawable\\custom_progress_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\layout_item_need.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\layout\\item_need.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\layout_item_donor.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\layout\\item_donor.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "shaale.vikas.app-debug-58:/layout_activity_main.xml.flat",
+        "source": "shaale.vikas.app-main-60:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\layout_fragment_add_edit_need.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\layout\\fragment_add_edit_need.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\layout_fragment_signup.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\layout\\fragment_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\mipmap_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\mipmap\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\mipmap_ic_launcher.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\mipmap\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-debug-58:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\NOOTHAN\\.gradle\\daemon\\8.13\\shaale.vikas.app-main-60:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    }
+]
